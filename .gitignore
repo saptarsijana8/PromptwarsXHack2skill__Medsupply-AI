@@ -1,0 +1,41 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Local databases (recreated by `python seed_db.py --reset` / on first start in DEMO_MODE) ---
+*.db
+*.db-journal
+*.sqlite3
+
+# --- Node / Next.js ---
+node_modules/
+.next/
+out/
+dist/
+build/
+.vercel
+*.tsbuildinfo
+
+# --- Local environment files & secrets (never commit) ---
+.env
+.env.local
+.env.*.local
+# ...but DO keep the documented templates:
+!.env.example
+!.env.local.example
+
+# --- Logs & OS ---
+*.log
+.DS_Store
+Thumbs.db

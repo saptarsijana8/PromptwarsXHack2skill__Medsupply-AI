@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-main: #07152f;
+  --bg-sidebar: #061329;
+  --bg-card: #10284a;
+  --bg-card-alt: #142e52;
+  --brand-blue: #3289f6;
+  --brand-cyan: #39c9e8;
+  --brand-green: #19d69a;
+  --brand-orange: #f6a43a;
+  --brand-red: #f05a72;
+  --text-primary: #f5f8ff;
+  --text-secondary: #a8b8d0;
+}
+
+html,
+body {
+  background-color: #07152f;
+  color: #f5f8ff;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #061329;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e3b68;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3289f6;
+}
+
+/* Leaflet Dark Theme Overrides */
+.leaflet-container {
+  background: #061329 !important;
+  font-family: inherit !important;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #10284a !important;
+  color: #f5f8ff !important;
+  border: 1px solid rgba(50, 137, 246, 0.25);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45) !important;
+}
+
+.leaflet-popup-close-button {
+  color: #a8b8d0 !important;
+}
+
+/* Print-friendly layout for Reports */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+  aside,
+  header,
+  .no-print {
+    display: none !important;
+  }
+  .print-card {
+    background: #ffffff !important;
+    border: 1px solid #d1d5db !important;
+    color: #111827 !important;
+  }
+}
