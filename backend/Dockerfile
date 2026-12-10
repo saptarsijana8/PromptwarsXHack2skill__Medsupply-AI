@@ -10,6 +10,9 @@ RUN pip install --no-cache-dir --upgrade pip && \
     useradd --create-home --shell /usr/sbin/nologin appuser
 
 COPY --chown=appuser:appuser . .
+
+RUN chown appuser:appuser /app
+
 USER appuser
 
 EXPOSE 8000
